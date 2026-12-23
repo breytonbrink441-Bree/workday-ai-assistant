@@ -1,48 +1,129 @@
-# Workday AI Assistant
+# AI Workplace Productivity Assistant 🚀
 
-Build a modern, responsive SaaS web application called **AI Workplace Productivity Assistant**.
+An AI-powered workplace productivity application designed to help professionals save time, improve communication, and simplify everyday workplace tasks using Artificial Intelligence.
 
-Create a clean, professional dashboard with a white/light-grey theme, optional Dark Mode, sidebar navigation, and mobile-friendly layout.
+## 📌 Project Overview
 
-Include three main AI-powered tools:
+The **AI Workplace Productivity Assistant** is a modern, responsive web application that provides intelligent tools to support workplace productivity.
 
-1. **Smart Email Generator:** Generate professional emails from user instructions. Support Formal, Friendly, and Persuasive tones. Allow users to edit and copy generated emails.
+The application helps users generate professional emails, research information, summarise content, and receive AI-powered assistance through an interactive chatbot.
 
-2. **AI Research Assistant:** Accept topics, pasted articles, and website URLs. Generate meaningful summaries, key insights, and practical recommendations.
+It features a clean SaaS-style dashboard with Light Mode and Dark Mode options.
 
-3. **AI Workplace Chatbot:** Provide an interactive AI assistant that answers workplace-related questions with intelligent, context-aware responses.
+## ✨ Features Implemented
 
-**Requirements:**
-- Modern dashboard with sidebar navigation.
-- Responsive design.
-- Structured AI prompts and genuinely AI-generated responses.
-- Editable, copyable outputs.
-- Loading indicators and clear error messages.
-- Dark Mode toggle.
+### 1. Smart Email Generator
+- Generate professional emails using AI.
+- Supports multiple writing tones:
+  - Formal
+  - Friendly
+  - Persuasive
+- Editable AI-generated email content.
+- Copy generated emails easily.
+
+### 2. AI Research Assistant
+- Research topics and workplace-related questions.
+- Summarise articles and website content.
+- Generate key insights.
+- Provide useful recommendations.
+
+### 3. AI Chatbot Interface
+- Interactive AI workplace assistant.
+- Responds to user prompts.
+- Provides workplace-related guidance.
+- Supports conversational interactions.
+
+### 4. User Interface
+- Modern SaaS dashboard design.
+- Sidebar navigation.
+- Responsive layout for desktop and mobile devices.
+- Light Mode and Dark Mode.
+- Editable AI outputs.
+- Loading indicators and error handling.
 - Responsible AI disclaimer.
-- Clean typography and intuitive user experience.
 
-**Technical constraints:** Frontend only, no custom backend, database, or authentication. Use client-side functionality and integrate an available AI API securely through a supported AI integration if possible. Never expose API keys in frontend code. Do not use hardcoded sample responses as substitutes for AI functionality.
+## 🛠️ Technologies and Tools Used
 
-Make the application fully functional, polished, and suitable for a professional workplace demonstration.Build me an iPhone and Android app for
+- **Lovable AI:** AI-powered application development.
+- **HTML5:** Web structure.
+- **CSS3:** Styling and responsive design.
+- **JavaScript / TypeScript:** Application functionality.
+- **React:** User interface development.
+- **Tailwind CSS:** Responsive styling.
+- **AI Integration:** AI-generated responses and productivity assistance.
+- **GitHub:** Source code management and project documentation.
 
-This project was built with [Lovable](https://lovable.dev).
+*Note: Technologies listed should be adjusted to match the actual generated application.*
 
-## Build with Lovable
+## ⚙️ Setup Instructions
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/7e57c886-3968-48f8-9bf3-655db5305f6e).
+### Prerequisites
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+Before running the project, ensure you have:
 
-## Development
+- Node.js installed.
+- npm installed.
+- Git installed.
+- A code editor such as Visual Studio Code.
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+### Installation
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+**1. Clone the repository**
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+**2. Navigate to the project folder**
+
+```bash
+cd ai-workplace-productivity-assistant
+```
+
+**3. Install dependencies**
+
+```bash
+npm install
+```
+
+**4. Start the development server**
+
+```bash
 npm run dev
 ```
+
+**5. Open the application**
+
+Open the local URL displayed in your terminal, usually:
+
+```text
+http://localhost:5173
+```
+
+## 🔐 AI Integration
+
+The application is designed to provide AI-generated responses rather than relying on predefined sample answers.
+
+AI functionality requires a supported AI integration and valid API configuration. API keys must never be exposed in frontend code.
+
+## ⚠️ Responsible AI Disclaimer
+
+AI-generated information may occasionally be inaccurate or incomplete.
+
+Users should verify important information before making workplace decisions. Do not submit confidential company information, personal information, or sensitive data without proper authorization.
+
+## 🎯 Project Objective
+
+The main objective of this project is to demonstrate how Artificial Intelligence can improve workplace productivity by automating repetitive tasks, supporting professional communication, and making information more accessible.
+
+## 👨‍💻 Project Status
+
+**Project:** AI Workplace Productivity Assistant
+
+**Status:** In Development
+
+**Purpose:** AI Skills Acceleration Programme
+
+---
+
+*Built with the goal of making everyday workplace tasks smarter, faster, and more efficient.*
