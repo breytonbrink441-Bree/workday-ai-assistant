@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- AI calls go through `src/routes/api/ai/*` server routes that stream newline-delimited JSON (`AiStreamLine`); prompts and the gateway SDK live in `src/lib/*.server.ts`. Why: keeps the key and prompts off the browser and lets errors surface mid-stream.
+- Request shapes and limits are defined once in `src/lib/ai-schemas.ts` and shared by pages and routes. Why: client and server validation cannot drift.
+- Tool page state uses `useSessionState` (in-memory per tab), never a database or browser storage. Why: the owner wants no accounts and no saved history.
